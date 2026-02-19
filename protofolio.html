@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                background-color: black;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .top{
+                margin-top: 0%;
+                background-color: black;
+                display:flex;
+                align-items: center;
+                justify-content: space-around;
+                
+            }
+            .logo{
+                background-color: black;
+                color:white;
+                margin:0;
+                padding: 10px 20px;
+            }
+            .licks{
+                font-size:10px;
+                color:white;
+                width: 200px;
+                height: 25px;
+                margin: 0;
+                padding: 0;
+                display:flex;
+                gap: 1000px;
+                justify-content: space-evenly;
+            }
+            button{
+                background-color: rgb(59, 58, 58);
+                color:rgb(147, 146, 146);
+                width: 75px;
+                height: 30px;
+                border-radius: 5px;
+                border: none;
+                cursor: pointer;
+                margin:0;
+            }
+            .about-me{
+                padding:100px 100px;
+                margin-top: 0%;
+                background-color: black;
+                color:white;
+                height: 70vh;
+                display:flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .skill{
+                background-color: black;
+                color:white;
+                min-height: 500px;
+                display:flex;
+                flex-direction: column;
+                justify-content: flex-start;
+                padding-top:80px;
+            }
+            .skill-head{
+                display:flex;
+                justify-content: center;
+                align-items: center;
+                gap:15px;
+            }
+            .connectivity{
+                background-color: black;
+                color:white;
+                height: 500px;
+                display:flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .contact{
+                background-color: black;
+                color:white;
+                height: 500px;
+                display:flex;
+                justify-content: center;
+                align-items: center;
+            }
+            html{
+                scroll-behavior: smooth;
+            }
+            p{
+                color:white;
+                font-size: large;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            }
+            .matter{
+                width:70%;
+                height:100%;
+                align-items: center;
+                justify-content: center;
+                background-color: black;
+                color:white;                font-size: large;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            }
+            .photo{
+                width: 30%;
+                height: 100%;
+                background-image: url("gita-02.jpg");
+                background-size: cover;
+                background-position: center;
+                border-radius: 20px;
+                box-shadow:
+        0 0 25px rgba(255, 0, 80, 0.7),
+        0 0 50px rgba(255, 0, 200, 0.6),
+        0 0 80px rgba(120, 80, 255, 0.5),
+        0 0 120px rgba(0, 255, 255, 0.4);
+            }
+            .neon-text {
+  font-size: 60px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(90deg, #f73bf7, #b30860,#9a3a3a, #f7aaaa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.button1{
+            height: 77px;
+            width:250px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            background:linear-gradient(90deg, #f73bf7, #b30860,#9a3a3a, #f7aaaa);
+
+        }
+        .side{
+            font-size: 35px;
+            color:black;
+            height: 60px;
+            width: 60px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 50%;
+            margin-left: 60px;
+            animation: move 2s linear infinite;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+        }
+        .text{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color: white;
+            margin-left: 50px;
+            font-size: 20px;
+        }
+        .side-t{
+            font-size: 50px;
+            color: black;
+            margin-top: 40px;
+        }
+        .card{
+            margin-top: 50px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap:50px;
+        }
+        .c1,.c2,.c3,.c4,.c5,.c6,.c7,.c8{
+            width: 250px;
+            height: 250px;
+            background-color: rgb(55, 53, 53);
+            margin: 20px;
+            border-top: 5px solid;
+            border-image: linear-gradient(90deg , #f73bf7, #b30860,#9a3a3a, #f7aaaa,#f16060,#5a5aaa) 1;
+        }
+        .card div:hover{
+            transform: translateY(-15px);
+            transition: transform 0.3s ease;
+      }
+      .align{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      }
+      .cp{
+          height: 100px;
+          width:  100px;
+      }
+      .p1{
+            background-image: url("c1.png");
+            background-size: cover;
+            background-position: center; 
+            background-image: fixed;
+      }
+        .p2{
+                height: 70px;
+                width: 70px;
+                background-image: url("cpp.png");
+                background-size: cover;
+                background-position: center; 
+                background-image: fixed;
+        }
+      .font{
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+          margin-left:20px;
+      }
+      .m{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color:white;
+            margin-left: 20px;
+            font-size: 12px;
+            margin-top: -15px;
+      }
+        </style>
+    </head>
+    <body>
+        <div class="top">
+            <div class="logo"><h1>LOGO</h1></div>
+            <div class="licks">
+                <ul style="display:flex; list-style-type:none; margin:0; padding:0;justify-content: space-evenly;">
+                    <li style="margin-right:20px;"><a href="#about-me" style="color:white; text-decoration:none;">About Me</a></li>
+                    <li style="margin-right:20px;"><a href="#skill" style="color:white; text-decoration:none;">Skill</a></li>
+                    <li style="margin-right:20px;"><a href="#connectivity" style="color:white; text-decoration:none;">Connectivity</a></li>
+                </ul>
+            </div>
+            <div><a href="#contact"><button>Contact</button></a></div>
+        </div>
+        <div id="about-me" class="about-me">
+            <div class="matter">
+                <p><h1 class="neon-text">Suraj Kaushik</h1></p>
+                <h1>Full Stack Developer</h1>
+                <h1>I build responsive websites and learn new technologies every day</h1>
+                <h6>I am a passionate developer who loves to create and build amazing web experiences.</h6>
+                <div class="button1">
+                   <div class="text"><p>click me</p></div>
+                   <div class="side">
+                    <p class="side-t">→</p>
+                   </div>
+                </div>
+            </div>
+            <div class="photo"></div>
+        </div>
+        <div id="skill" class="skill">
+            <div class="skill-head">
+                <h1>Look at my </h1>
+                <h1 class="neon-text">Skills</h1>
+            </div>
+            <p class="align">Developed strong programming and problem-solving skills through consistent practice and hands-on learning.</p>
+            <div class="card">
+                <div class="c1"><div class="cp p1"></div>
+                <h1 class="font">C</h1>
+                <p class="m">Strong foundation in C programming with good understanding of syntax, control structures, and functions.</p>
+                </div>
+                <div class="c2"><div class="cp p2"></div>
+                <h1 class="font">C++</h1>
+                <p class="m">Proficient in C++ programming with experience in object-oriented programming, data structures, and algorithms.</p>
+                </div>
+                <div class="c3"><div class="cp p"></div>
+                    <h1 class="font">Python</h1>
+                    <p class="m">Proficient in Python programming with experience in web development, data analysis, and machine learning.</p>
+                </div>
+                <div class="c4"><div class="cp p"></div>
+                <h1 class="font">Java</h1>
+                <p class="m">Proficient in Java programming with experience in object-oriented programming, data structures, and algorithms.</p>
+                </div>
+                <div class="c5"><div class="cp p"></div>
+                <h1 class="font">HTML</h1>
+                <p class="m">Proficient in HTML with experience in creating responsive web pages and structuring content effectively.</p>
+                </div>
+                <div class="c6"><div class="cp p"></div>
+                <h1 class="font">CSS</h1>
+                <p class="m">Proficient in CSS with experience in responsive design, layout creation, and styling web pages effectively.</p>
+                </div>
+                <div class="c7"><div class="cp p"></div>
+                <h1 class="font">SQL</h1>
+                <p class="m">Proficient in SQL with experience in database design, query optimization, and data manipulation.</p>
+                </div>
+                <div class="c8"><div class="cp p"></div>
+                <h1 class="font">DSA</h1>
+                <p class="m">Proficient in DSA with experience in problem-solving, algorithm design, and data structure implementation.</p>
+                </div>
+            </div>
+        </div>
+        <div id="connectivity" class="connectivity"><h1>Connectivity</h1></div>
+    </body>
+</html>
